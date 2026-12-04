@@ -1,4 +1,4 @@
-# Week 01 Task – Weather Information App
+# Weather Information App
 
 ## Description
 A Python application that retrieves current weather
